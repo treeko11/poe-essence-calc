@@ -11,9 +11,11 @@ Screaming and Shrieking essences as they are, or vendor them 3-for-1 up to the n
 
 ## How prices update
 
-poe.ninja doesn't allow browsers to fetch its data directly, so a GitHub Actions
-workflow (`.github/workflows/pages.yml`) runs `build_data.py` every hour and
-redeploys the site with fresh price files. Pages prices can be up to about an hour old.
+poe.ninja doesn't allow browsers to fetch its data directly, so the deploy
+workflow (`.github/workflows/pages.yml`) runs `build_data.py` and publishes the
+prices along with the site. It runs on every push to `main`, or when you start it by hand
+(Actions tab > Deploy to Pages > Run workflow, or `gh workflow run pages.yml`).
+There's no automatic schedule, so Pages prices are as old as the last deploy.
 
 ## Run locally (live prices)
 

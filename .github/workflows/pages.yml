@@ -1,10 +1,8 @@
-name: Update prices and deploy to Pages
+name: Deploy to Pages
 
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "17 * * * *"   # hourly
   workflow_dispatch:
 
 permissions:
